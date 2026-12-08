@@ -16,12 +16,12 @@
       "category": "education",
       "versions": [
         {
-          "version": "1.1.12",
-          "buildVersion": "12",
-          "date": "2026-12-08T09:53:43Z",
-          "localizedDescription": "نسخة 1.1.12",
-          "downloadURL": "https://raw.githubusercontent.com/alkndabdula-code/cy-releases/main/CY-1.1.12.ipa",
-          "size": 490537,
+          "version": "1.1.14",
+          "buildVersion": "14",
+          "date": "2026-12-08T09:54:57Z",
+          "localizedDescription": "نسخة 1.1.14",
+          "downloadURL": "https://raw.githubusercontent.com/alkndabdula-code/cy-releases/main/CY-1.1.14.ipa",
+          "size": 490536,
           "minOSVersion": "16.0"
         }
       ],
