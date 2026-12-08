@@ -1,0 +1,37 @@
+{
+  "name": "CY",
+  "identifier": "com.alkandari.cy.source",
+  "subtitle": "دوراتك المترجمة",
+  "iconURL": "https://raw.githubusercontent.com/alkndabdula-code/cy-releases/main/icon.png",
+  "tintColor": "6CA8FF",
+  "apps": [
+    {
+      "name": "CY",
+      "bundleIdentifier": "com.alkandari.tarjim",
+      "developerName": "Abdulaziz",
+      "subtitle": "دوراتك المترجمة",
+      "localizedDescription": "مكتبة دوراتك المترجمة من اللابتوب.",
+      "iconURL": "https://raw.githubusercontent.com/alkndabdula-code/cy-releases/main/icon.png",
+      "tintColor": "6CA8FF",
+      "category": "education",
+      "versions": [
+        {
+          "version": "1.1.11",
+          "buildVersion": "11",
+          "date": "2026-12-08T09:07:48Z",
+          "localizedDescription": "نسخة 1.1.11",
+          "downloadURL": "https://raw.githubusercontent.com/alkndabdula-code/cy-releases/main/CY-1.1.11.ipa",
+          "size": 490536,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "CY يحتاج يوصل للابتوب في البيت عشان ينزّل دروسك."
+        }
+      }
+    }
+  ],
+  "news": []
+}
