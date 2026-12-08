@@ -3,7 +3,7 @@
   "identifier": "com.alkandari.cy.source",
   "subtitle": "دوراتك المترجمة",
   "iconURL": "https://raw.githubusercontent.com/alkndabdula-code/cy-releases/main/icon.png",
-  "tintColor": "6CA8FF",
+  "tintColor": "2DD4BF",
   "apps": [
     {
       "name": "CY",
@@ -12,16 +12,16 @@
       "subtitle": "دوراتك المترجمة",
       "localizedDescription": "مكتبة دوراتك المترجمة من اللابتوب.",
       "iconURL": "https://raw.githubusercontent.com/alkndabdula-code/cy-releases/main/icon.png",
-      "tintColor": "6CA8FF",
+      "tintColor": "2DD4BF",
       "category": "education",
       "versions": [
         {
-          "version": "1.1.14",
-          "buildVersion": "14",
-          "date": "2026-12-08T09:54:57Z",
-          "localizedDescription": "نسخة 1.1.14",
-          "downloadURL": "https://raw.githubusercontent.com/alkndabdula-code/cy-releases/main/CY-1.1.14.ipa",
-          "size": 490536,
+          "version": "1.1.19",
+          "buildVersion": "19",
+          "date": "2026-12-08T12:24:23Z",
+          "localizedDescription": "نسخة 1.1.19",
+          "downloadURL": "https://raw.githubusercontent.com/alkndabdula-code/cy-releases/main/CY-1.1.19.ipa",
+          "size": 907307,
           "minOSVersion": "16.0"
         }
       ],
